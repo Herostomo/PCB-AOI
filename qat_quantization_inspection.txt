@@ -1,0 +1,614 @@
+Model: C:\Users\kshit\PCB_AOI\QAT\best_int8_ort_optimized.onnx
+Graph nodes: 471
+
+Operator counts:
+  DequantizeLinear: 157
+  Conv: 84
+  QuickGelu: 77
+  QuantizeLinear: 75
+  Concat: 17
+  Add: 14
+  Split: 9
+  ReorderInput: 9
+  ReorderOutput: 9
+  Reshape: 8
+  MaxPool: 3
+  Resize: 2
+  Sub: 2
+  Transpose: 1
+  Softmax: 1
+  Div: 1
+  Mul: 1
+  Sigmoid: 1
+
+Initializer data types:
+  FLOAT: 242
+  INT8: 85
+  UINT8: 73
+  INT64: 9
+
+Conv node input/weight/output types:
+  Conv #1: /model.0/conv/Conv
+    input X: '/model.0/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.0/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.0/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.0/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #2: /model.1/conv/Conv
+    input X: '/model.1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #3: /model.2/cv1/conv/Conv
+    input X: '/model.2/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.2/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.2/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.2/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #4: /model.2/m.0/cv1/conv/Conv
+    input X: '/model.2/m.0/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.2/m.0/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.2/m.0/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.2/m.0/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #5: /model.2/m.0/cv2/conv/Conv
+    input X: '/model.2/m.0/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.2/m.0/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.2/m.0/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.2/m.0/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #6: /model.2/m.1/cv1/conv/Conv
+    input X: '/model.2/m.1/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.2/m.1/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.2/m.1/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.2/m.1/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #7: /model.2/m.1/cv2/conv/Conv
+    input X: '/model.2/m.1/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.2/m.1/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.2/m.1/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.2/m.1/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #8: /model.2/cv2/conv/Conv
+    input X: '/model.2/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.2/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.2/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.2/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #9: /model.3/conv/Conv
+    input X: '/model.3/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.3/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.3/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.3/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #10: /model.4/cv1/conv/Conv
+    input X: '/model.4/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.4/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.4/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.4/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #11: /model.4/m.0/cv1/conv/Conv
+    input X: '/model.4/m.0/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.4/m.0/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.4/m.0/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.4/m.0/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #12: /model.4/m.0/cv2/conv/Conv
+    input X: '/model.4/m.0/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.4/m.0/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.4/m.0/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.4/m.0/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #13: /model.4/m.1/cv1/conv/Conv
+    input X: '/model.4/m.1/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.4/m.1/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.4/m.1/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.4/m.1/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #14: /model.4/m.1/cv2/conv/Conv
+    input X: '/model.4/m.1/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.4/m.1/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.4/m.1/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.4/m.1/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #15: /model.4/m.2/cv1/conv/Conv
+    input X: '/model.4/m.2/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.4/m.2/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.4/m.2/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.4/m.2/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #16: /model.4/m.2/cv2/conv/Conv
+    input X: '/model.4/m.2/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.4/m.2/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.4/m.2/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.4/m.2/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #17: /model.4/m.3/cv1/conv/Conv
+    input X: '/model.4/m.3/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.4/m.3/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.4/m.3/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.4/m.3/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #18: /model.4/m.3/cv2/conv/Conv
+    input X: '/model.4/m.3/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.4/m.3/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.4/m.3/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.4/m.3/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #19: /model.4/cv2/conv/Conv
+    input X: '/model.4/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.4/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.4/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.4/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #20: /model.5/conv/Conv
+    input X: '/model.5/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.5/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.5/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.5/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #21: /model.6/cv1/conv/Conv
+    input X: '/model.6/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.6/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.6/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.6/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #22: /model.6/m.0/cv1/conv/Conv
+    input X: '/model.6/m.0/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.6/m.0/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.6/m.0/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.6/m.0/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #23: /model.6/m.0/cv2/conv/Conv
+    input X: '/model.6/m.0/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.6/m.0/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.6/m.0/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.6/m.0/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #24: /model.6/m.1/cv1/conv/Conv
+    input X: '/model.6/m.1/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.6/m.1/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.6/m.1/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.6/m.1/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #25: /model.6/m.1/cv2/conv/Conv
+    input X: '/model.6/m.1/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.6/m.1/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.6/m.1/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.6/m.1/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #26: /model.6/m.2/cv1/conv/Conv
+    input X: '/model.6/m.2/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.6/m.2/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.6/m.2/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.6/m.2/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #27: /model.6/m.2/cv2/conv/Conv
+    input X: '/model.6/m.2/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.6/m.2/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.6/m.2/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.6/m.2/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #28: /model.6/m.3/cv1/conv/Conv
+    input X: '/model.6/m.3/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.6/m.3/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.6/m.3/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.6/m.3/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #29: /model.6/m.3/cv2/conv/Conv
+    input X: '/model.6/m.3/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.6/m.3/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.6/m.3/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.6/m.3/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #30: /model.6/cv2/conv/Conv
+    input X: '/model.6/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.6/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.6/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.6/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #31: /model.7/conv/Conv
+    input X: '/model.7/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.7/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.7/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.7/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #32: /model.8/cv1/conv/Conv
+    input X: '/model.8/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.8/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.8/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.8/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #33: /model.8/m.0/cv1/conv/Conv
+    input X: '/model.8/m.0/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.8/m.0/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.8/m.0/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.8/m.0/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #34: /model.8/m.0/cv2/conv/Conv
+    input X: '/model.8/m.0/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.8/m.0/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.8/m.0/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.8/m.0/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #35: /model.8/m.1/cv1/conv/Conv
+    input X: '/model.8/m.1/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.8/m.1/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.8/m.1/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.8/m.1/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #36: /model.8/m.1/cv2/conv/Conv
+    input X: '/model.8/m.1/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.8/m.1/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.8/m.1/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.8/m.1/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #37: /model.8/cv2/conv/Conv
+    input X: '/model.8/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.8/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.8/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.8/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #38: /model.9/cv1/conv/Conv
+    input X: '/model.9/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.9/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.9/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.9/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #39: /model.9/cv2/conv/Conv
+    input X: '/model.9/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.9/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.9/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.9/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #40: /model.12/cv1/conv/Conv
+    input X: '/model.12/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.12/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.12/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.12/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #41: /model.12/m.0/cv1/conv/Conv
+    input X: '/model.12/m.0/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.12/m.0/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.12/m.0/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.12/m.0/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #42: /model.12/m.0/cv2/conv/Conv
+    input X: '/model.12/m.0/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.12/m.0/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.12/m.0/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.12/m.0/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #43: /model.12/m.1/cv1/conv/Conv
+    input X: '/model.12/m.1/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.12/m.1/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.12/m.1/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.12/m.1/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #44: /model.12/m.1/cv2/conv/Conv
+    input X: '/model.12/m.1/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.12/m.1/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.12/m.1/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.12/m.1/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #45: /model.12/cv2/conv/Conv
+    input X: '/model.12/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.12/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.12/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.12/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #46: /model.15/cv1/conv/Conv
+    input X: '/model.15/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.15/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.15/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.15/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #47: /model.15/m.0/cv1/conv/Conv
+    input X: '/model.15/m.0/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.15/m.0/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.15/m.0/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.15/m.0/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #48: /model.15/m.0/cv2/conv/Conv
+    input X: '/model.15/m.0/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.15/m.0/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.15/m.0/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.15/m.0/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #49: /model.15/m.1/cv1/conv/Conv
+    input X: '/model.15/m.1/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.15/m.1/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.15/m.1/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.15/m.1/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #50: /model.15/m.1/cv2/conv/Conv
+    input X: '/model.15/m.1/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.15/m.1/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.15/m.1/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.15/m.1/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #51: /model.15/cv2/conv/Conv
+    input X: '/model.15/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.15/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.15/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.15/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #52: /model.16/conv/Conv
+    input X: '/model.16/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.16/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.16/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.16/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #53: /model.18/cv1/conv/Conv
+    input X: '/model.18/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.18/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.18/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.18/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #54: /model.18/m.0/cv1/conv/Conv
+    input X: '/model.18/m.0/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.18/m.0/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.18/m.0/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.18/m.0/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #55: /model.18/m.0/cv2/conv/Conv
+    input X: '/model.18/m.0/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.18/m.0/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.18/m.0/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.18/m.0/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #56: /model.18/m.1/cv1/conv/Conv
+    input X: '/model.18/m.1/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.18/m.1/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.18/m.1/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.18/m.1/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #57: /model.18/m.1/cv2/conv/Conv
+    input X: '/model.18/m.1/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.18/m.1/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.18/m.1/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.18/m.1/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #58: /model.18/cv2/conv/Conv
+    input X: '/model.18/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.18/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.18/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.18/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #59: /model.19/conv/Conv
+    input X: '/model.19/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.19/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.19/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.19/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #60: /model.21/cv1/conv/Conv
+    input X: '/model.21/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.21/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.21/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.21/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #61: /model.21/m.0/cv1/conv/Conv
+    input X: '/model.21/m.0/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.21/m.0/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.21/m.0/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.21/m.0/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #62: /model.21/m.0/cv2/conv/Conv
+    input X: '/model.21/m.0/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.21/m.0/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.21/m.0/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.21/m.0/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #63: /model.21/m.1/cv1/conv/Conv
+    input X: '/model.21/m.1/cv1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.21/m.1/cv1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.21/m.1/cv1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.21/m.1/cv1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #64: /model.21/m.1/cv2/conv/Conv
+    input X: '/model.21/m.1/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.21/m.1/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.21/m.1/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.21/m.1/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #65: /model.21/cv2/conv/Conv
+    input X: '/model.21/cv2/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.21/cv2/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.21/cv2/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.21/cv2/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #66: /model.22/cv2.2/cv2.2.0/conv/Conv
+    input X: '/model.22/cv2.2/cv2.2.0/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.22/cv2.2/cv2.2.0/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.22/cv2.2/cv2.2.0/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.22/cv2.2/cv2.2.0/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #67: /model.22/cv2.2/cv2.2.1/conv/Conv
+    input X: '/model.22/cv2.2/cv2.2.1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.22/cv2.2/cv2.2.1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.22/cv2.2/cv2.2.1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.22/cv2.2/cv2.2.1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #68: /model.22/cv2.2/cv2.2.2/Conv_output_0_nchwc
+    input X: 'reorder_token_153' dtype=UNKNOWN (producer: ReorderInput (ReorderInput_token_154))
+    weight W: 'reorder_token_152' dtype=FLOAT (initializer: True)
+    output Y: 'reorder_token_155' dtype=UNKNOWN (consumers: ReorderOutput)
+  Conv #69: /model.22/cv2.1/cv2.1.0/conv/Conv
+    input X: '/model.19/conv/input_quantizer/DequantizeLinear_output_0/duplicated' dtype=FLOAT (producer: DequantizeLinear (/model.19/conv/input_quantizer/DequantizeLinear/duplicated))
+    weight W: '/model.22/cv2.1/cv2.1.0/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.22/cv2.1/cv2.1.0/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #70: /model.22/cv2.1/cv2.1.1/conv/Conv
+    input X: '/model.22/cv2.1/cv2.1.1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.22/cv2.1/cv2.1.1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.22/cv2.1/cv2.1.1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.22/cv2.1/cv2.1.1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #71: /model.22/cv2.1/cv2.1.2/Conv_output_0_nchwc
+    input X: 'reorder_token_157' dtype=UNKNOWN (producer: ReorderInput (ReorderInput_token_158))
+    weight W: 'reorder_token_156' dtype=FLOAT (initializer: True)
+    output Y: 'reorder_token_159' dtype=UNKNOWN (consumers: ReorderOutput)
+  Conv #72: /model.22/cv2.0/cv2.0.0/conv/Conv
+    input X: '/model.16/conv/input_quantizer/DequantizeLinear_output_0/duplicated' dtype=FLOAT (producer: DequantizeLinear (/model.16/conv/input_quantizer/DequantizeLinear/duplicated))
+    weight W: '/model.22/cv2.0/cv2.0.0/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.22/cv2.0/cv2.0.0/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #73: /model.22/cv2.0/cv2.0.1/conv/Conv
+    input X: '/model.22/cv2.0/cv2.0.1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.22/cv2.0/cv2.0.1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.22/cv2.0/cv2.0.1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.22/cv2.0/cv2.0.1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #74: /model.22/cv2.0/cv2.0.2/Conv_output_0_nchwc
+    input X: 'reorder_token_161' dtype=UNKNOWN (producer: ReorderInput (ReorderInput_token_162))
+    weight W: 'reorder_token_160' dtype=FLOAT (initializer: True)
+    output Y: 'reorder_token_163' dtype=UNKNOWN (consumers: ReorderOutput)
+  Conv #75: /model.22/dfl/conv/Conv_output_0_nchwc
+    input X: 'reorder_token_165' dtype=UNKNOWN (producer: ReorderInput (ReorderInput_token_166))
+    weight W: 'reorder_token_164' dtype=FLOAT (initializer: True)
+    output Y: 'reorder_token_167' dtype=UNKNOWN (consumers: ReorderOutput)
+  Conv #76: /model.22/cv3.2/cv3.2.0/conv/Conv
+    input X: '/model.22/cv2.2/cv2.2.0/conv/input_quantizer/DequantizeLinear_output_0/duplicated' dtype=FLOAT (producer: DequantizeLinear (/model.22/cv2.2/cv2.2.0/conv/input_quantizer/DequantizeLinear/duplicated))
+    weight W: '/model.22/cv3.2/cv3.2.0/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.22/cv3.2/cv3.2.0/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #77: /model.22/cv3.2/cv3.2.1/conv/Conv
+    input X: '/model.22/cv3.2/cv3.2.1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.22/cv3.2/cv3.2.1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.22/cv3.2/cv3.2.1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.22/cv3.2/cv3.2.1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #78: /model.22/cv3.2/cv3.2.2/Conv_output_0_nchwc
+    input X: 'reorder_token_170' dtype=UNKNOWN (producer: ReorderInput (ReorderInput_token_171))
+    weight W: 'reorder_token_168' dtype=FLOAT (initializer: True)
+    output Y: 'reorder_token_172' dtype=UNKNOWN (consumers: ReorderOutput)
+  Conv #79: /model.22/cv3.1/cv3.1.0/conv/Conv
+    input X: '/model.19/conv/input_quantizer/DequantizeLinear_output_0/duplicated_token_2' dtype=FLOAT (producer: DequantizeLinear (/model.19/conv/input_quantizer/DequantizeLinear/duplicated_token_3))
+    weight W: '/model.22/cv3.1/cv3.1.0/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.22/cv3.1/cv3.1.0/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #80: /model.22/cv3.1/cv3.1.1/conv/Conv
+    input X: '/model.22/cv3.1/cv3.1.1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.22/cv3.1/cv3.1.1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.22/cv3.1/cv3.1.1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.22/cv3.1/cv3.1.1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #81: /model.22/cv3.1/cv3.1.2/Conv_output_0_nchwc
+    input X: 'reorder_token_175' dtype=UNKNOWN (producer: ReorderInput (ReorderInput_token_176))
+    weight W: 'reorder_token_173' dtype=FLOAT (initializer: True)
+    output Y: 'reorder_token_177' dtype=UNKNOWN (consumers: ReorderOutput)
+  Conv #82: /model.22/cv3.0/cv3.0.0/conv/Conv
+    input X: '/model.16/conv/input_quantizer/DequantizeLinear_output_0/duplicated_token_0' dtype=FLOAT (producer: DequantizeLinear (/model.16/conv/input_quantizer/DequantizeLinear/duplicated_token_1))
+    weight W: '/model.22/cv3.0/cv3.0.0/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.22/cv3.0/cv3.0.0/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #83: /model.22/cv3.0/cv3.0.1/conv/Conv
+    input X: '/model.22/cv3.0/cv3.0.1/conv/input_quantizer/DequantizeLinear_output_0' dtype=FLOAT (producer: DequantizeLinear (/model.22/cv3.0/cv3.0.1/conv/input_quantizer/DequantizeLinear))
+    weight W: '/model.22/cv3.0/cv3.0.1/conv/weight_quantizer/DequantizeLinear_output_0' dtype=FLOAT (initializer: False)
+    output Y: '/model.22/cv3.0/cv3.0.1/conv/Conv_output_0' dtype=FLOAT (consumers: QuickGelu)
+  Conv #84: /model.22/cv3.0/cv3.0.2/Conv_output_0_nchwc
+    input X: 'reorder_token_180' dtype=UNKNOWN (producer: ReorderInput (ReorderInput_token_181))
+    weight W: 'reorder_token_178' dtype=FLOAT (initializer: True)
+    output Y: 'reorder_token_182' dtype=UNKNOWN (consumers: ReorderOutput)
+
+QuantizeLinear / DequantizeLinear paths:
+  DequantizeLinear #1: 'model.0.conv.weight' (INT8) -> '/model.0/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #2: 'images' (FLOAT) -> 'qdq_s8_to_u8_quant' (UINT8)
+  DequantizeLinear #3: 'qdq_s8_to_u8_quant' (UINT8) -> '/model.0/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #4: '/model.0/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_5' (UINT8)
+  DequantizeLinear #5: 'qdq_s8_to_u8_quant_token_5' (UINT8) -> '/model.1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #6: 'model.1.conv.weight' (INT8) -> '/model.1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #7: '/model.1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_7' (UINT8)
+  DequantizeLinear #8: 'qdq_s8_to_u8_quant_token_7' (UINT8) -> '/model.2/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #9: 'model.2.cv1.conv.weight' (INT8) -> '/model.2/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #10: '/model.2/m.0/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_9' (UINT8)
+  DequantizeLinear #11: 'qdq_s8_to_u8_quant_token_9' (UINT8) -> '/model.2/m.0/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #12: 'model.2.m.0.cv1.conv.weight' (INT8) -> '/model.2/m.0/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #13: '/model.2/m.0/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_11' (UINT8)
+  DequantizeLinear #14: 'qdq_s8_to_u8_quant_token_11' (UINT8) -> '/model.2/m.0/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #15: 'model.2.m.0.cv2.conv.weight' (INT8) -> '/model.2/m.0/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #16: '/model.2/m.1/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_13' (UINT8)
+  DequantizeLinear #17: 'qdq_s8_to_u8_quant_token_13' (UINT8) -> '/model.2/m.1/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #18: 'model.2.m.1.cv1.conv.weight' (INT8) -> '/model.2/m.1/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #19: '/model.2/m.1/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_15' (UINT8)
+  DequantizeLinear #20: 'qdq_s8_to_u8_quant_token_15' (UINT8) -> '/model.2/m.1/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #21: 'model.2.m.1.cv2.conv.weight' (INT8) -> '/model.2/m.1/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #22: '/model.2/Concat_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_17' (UINT8)
+  DequantizeLinear #23: 'qdq_s8_to_u8_quant_token_17' (UINT8) -> '/model.2/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #24: 'model.2.cv2.conv.weight' (INT8) -> '/model.2/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #25: '/model.2/cv2/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_19' (UINT8)
+  DequantizeLinear #26: 'qdq_s8_to_u8_quant_token_19' (UINT8) -> '/model.3/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #27: 'model.3.conv.weight' (INT8) -> '/model.3/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #28: '/model.3/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_21' (UINT8)
+  DequantizeLinear #29: 'qdq_s8_to_u8_quant_token_21' (UINT8) -> '/model.4/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #30: 'model.4.cv1.conv.weight' (INT8) -> '/model.4/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #31: '/model.4/m.0/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_23' (UINT8)
+  DequantizeLinear #32: 'qdq_s8_to_u8_quant_token_23' (UINT8) -> '/model.4/m.0/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #33: 'model.4.m.0.cv1.conv.weight' (INT8) -> '/model.4/m.0/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #34: '/model.4/m.0/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_25' (UINT8)
+  DequantizeLinear #35: 'qdq_s8_to_u8_quant_token_25' (UINT8) -> '/model.4/m.0/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #36: 'model.4.m.0.cv2.conv.weight' (INT8) -> '/model.4/m.0/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #37: '/model.4/m.1/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_27' (UINT8)
+  DequantizeLinear #38: 'qdq_s8_to_u8_quant_token_27' (UINT8) -> '/model.4/m.1/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #39: 'model.4.m.1.cv1.conv.weight' (INT8) -> '/model.4/m.1/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #40: '/model.4/m.1/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_29' (UINT8)
+  DequantizeLinear #41: 'qdq_s8_to_u8_quant_token_29' (UINT8) -> '/model.4/m.1/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #42: 'model.4.m.1.cv2.conv.weight' (INT8) -> '/model.4/m.1/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #43: '/model.4/m.2/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_31' (UINT8)
+  DequantizeLinear #44: 'qdq_s8_to_u8_quant_token_31' (UINT8) -> '/model.4/m.2/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #45: 'model.4.m.2.cv1.conv.weight' (INT8) -> '/model.4/m.2/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #46: '/model.4/m.2/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_33' (UINT8)
+  DequantizeLinear #47: 'qdq_s8_to_u8_quant_token_33' (UINT8) -> '/model.4/m.2/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #48: 'model.4.m.2.cv2.conv.weight' (INT8) -> '/model.4/m.2/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #49: '/model.4/m.3/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_35' (UINT8)
+  DequantizeLinear #50: 'qdq_s8_to_u8_quant_token_35' (UINT8) -> '/model.4/m.3/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #51: 'model.4.m.3.cv1.conv.weight' (INT8) -> '/model.4/m.3/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #52: '/model.4/m.3/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_37' (UINT8)
+  DequantizeLinear #53: 'qdq_s8_to_u8_quant_token_37' (UINT8) -> '/model.4/m.3/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #54: 'model.4.m.3.cv2.conv.weight' (INT8) -> '/model.4/m.3/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #55: '/model.4/Concat_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_39' (UINT8)
+  DequantizeLinear #56: 'qdq_s8_to_u8_quant_token_39' (UINT8) -> '/model.4/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #57: 'model.4.cv2.conv.weight' (INT8) -> '/model.4/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #58: '/model.5/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_41' (UINT8)
+  DequantizeLinear #59: 'qdq_s8_to_u8_quant_token_41' (UINT8) -> '/model.5/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #60: 'model.5.conv.weight' (INT8) -> '/model.5/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #61: '/model.5/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_43' (UINT8)
+  DequantizeLinear #62: 'qdq_s8_to_u8_quant_token_43' (UINT8) -> '/model.6/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #63: 'model.6.cv1.conv.weight' (INT8) -> '/model.6/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #64: '/model.6/m.0/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_45' (UINT8)
+  DequantizeLinear #65: 'qdq_s8_to_u8_quant_token_45' (UINT8) -> '/model.6/m.0/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #66: 'model.6.m.0.cv1.conv.weight' (INT8) -> '/model.6/m.0/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #67: '/model.6/m.0/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_47' (UINT8)
+  DequantizeLinear #68: 'qdq_s8_to_u8_quant_token_47' (UINT8) -> '/model.6/m.0/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #69: 'model.6.m.0.cv2.conv.weight' (INT8) -> '/model.6/m.0/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #70: '/model.6/m.1/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_49' (UINT8)
+  DequantizeLinear #71: 'qdq_s8_to_u8_quant_token_49' (UINT8) -> '/model.6/m.1/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #72: 'model.6.m.1.cv1.conv.weight' (INT8) -> '/model.6/m.1/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #73: '/model.6/m.1/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_51' (UINT8)
+  DequantizeLinear #74: 'qdq_s8_to_u8_quant_token_51' (UINT8) -> '/model.6/m.1/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #75: 'model.6.m.1.cv2.conv.weight' (INT8) -> '/model.6/m.1/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #76: '/model.6/m.2/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_53' (UINT8)
+  DequantizeLinear #77: 'qdq_s8_to_u8_quant_token_53' (UINT8) -> '/model.6/m.2/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #78: 'model.6.m.2.cv1.conv.weight' (INT8) -> '/model.6/m.2/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #79: '/model.6/m.2/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_55' (UINT8)
+  DequantizeLinear #80: 'qdq_s8_to_u8_quant_token_55' (UINT8) -> '/model.6/m.2/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #81: 'model.6.m.2.cv2.conv.weight' (INT8) -> '/model.6/m.2/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #82: '/model.6/m.3/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_57' (UINT8)
+  DequantizeLinear #83: 'qdq_s8_to_u8_quant_token_57' (UINT8) -> '/model.6/m.3/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #84: 'model.6.m.3.cv1.conv.weight' (INT8) -> '/model.6/m.3/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #85: '/model.6/m.3/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_59' (UINT8)
+  DequantizeLinear #86: 'qdq_s8_to_u8_quant_token_59' (UINT8) -> '/model.6/m.3/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #87: 'model.6.m.3.cv2.conv.weight' (INT8) -> '/model.6/m.3/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #88: '/model.6/Concat_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_61' (UINT8)
+  DequantizeLinear #89: 'qdq_s8_to_u8_quant_token_61' (UINT8) -> '/model.6/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #90: 'model.6.cv2.conv.weight' (INT8) -> '/model.6/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #91: '/model.7/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_63' (UINT8)
+  DequantizeLinear #92: 'qdq_s8_to_u8_quant_token_63' (UINT8) -> '/model.7/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #93: 'model.7.conv.weight' (INT8) -> '/model.7/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #94: '/model.7/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_65' (UINT8)
+  DequantizeLinear #95: 'qdq_s8_to_u8_quant_token_65' (UINT8) -> '/model.8/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #96: 'model.8.cv1.conv.weight' (INT8) -> '/model.8/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #97: '/model.8/m.0/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_67' (UINT8)
+  DequantizeLinear #98: 'qdq_s8_to_u8_quant_token_67' (UINT8) -> '/model.8/m.0/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #99: 'model.8.m.0.cv1.conv.weight' (INT8) -> '/model.8/m.0/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #100: '/model.8/m.0/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_69' (UINT8)
+  DequantizeLinear #101: 'qdq_s8_to_u8_quant_token_69' (UINT8) -> '/model.8/m.0/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #102: 'model.8.m.0.cv2.conv.weight' (INT8) -> '/model.8/m.0/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #103: '/model.8/m.1/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_71' (UINT8)
+  DequantizeLinear #104: 'qdq_s8_to_u8_quant_token_71' (UINT8) -> '/model.8/m.1/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #105: 'model.8.m.1.cv1.conv.weight' (INT8) -> '/model.8/m.1/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #106: '/model.8/m.1/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_73' (UINT8)
+  DequantizeLinear #107: 'qdq_s8_to_u8_quant_token_73' (UINT8) -> '/model.8/m.1/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #108: 'model.8.m.1.cv2.conv.weight' (INT8) -> '/model.8/m.1/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #109: '/model.8/Concat_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_75' (UINT8)
+  DequantizeLinear #110: 'qdq_s8_to_u8_quant_token_75' (UINT8) -> '/model.8/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #111: 'model.8.cv2.conv.weight' (INT8) -> '/model.8/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #112: '/model.8/cv2/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_77' (UINT8)
+  DequantizeLinear #113: 'qdq_s8_to_u8_quant_token_77' (UINT8) -> '/model.9/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #114: 'model.9.cv1.conv.weight' (INT8) -> '/model.9/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #115: '/model.9/m/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_79' (UINT8)
+  DequantizeLinear #116: 'qdq_s8_to_u8_quant_token_79' (UINT8) -> '/model.9/m/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #117: '/model.9/m/input_quantizer_1/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_81' (UINT8)
+  DequantizeLinear #118: 'qdq_s8_to_u8_quant_token_81' (UINT8) -> '/model.9/m/input_quantizer_1/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #119: '/model.9/m/input_quantizer_2/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_83' (UINT8)
+  DequantizeLinear #120: 'qdq_s8_to_u8_quant_token_85' (UINT8) -> '/model.9/m_2/MaxPool_output_0_post_dq' (FLOAT)
+  QuantizeLinear #121: '/model.9/Concat_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_87' (UINT8)
+  DequantizeLinear #122: 'qdq_s8_to_u8_quant_token_87' (UINT8) -> '/model.9/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #123: 'model.9.cv2.conv.weight' (INT8) -> '/model.9/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #124: '/model.11/Concat_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_89' (UINT8)
+  DequantizeLinear #125: 'qdq_s8_to_u8_quant_token_89' (UINT8) -> '/model.12/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #126: 'model.12.cv1.conv.weight' (INT8) -> '/model.12/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #127: '/model.12/m.0/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_91' (UINT8)
+  DequantizeLinear #128: 'qdq_s8_to_u8_quant_token_91' (UINT8) -> '/model.12/m.0/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #129: 'model.12.m.0.cv1.conv.weight' (INT8) -> '/model.12/m.0/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #130: '/model.12/m.0/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_93' (UINT8)
+  DequantizeLinear #131: 'qdq_s8_to_u8_quant_token_93' (UINT8) -> '/model.12/m.0/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #132: 'model.12.m.0.cv2.conv.weight' (INT8) -> '/model.12/m.0/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #133: '/model.12/m.1/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_95' (UINT8)
+  DequantizeLinear #134: 'qdq_s8_to_u8_quant_token_95' (UINT8) -> '/model.12/m.1/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #135: 'model.12.m.1.cv1.conv.weight' (INT8) -> '/model.12/m.1/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #136: '/model.12/m.1/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_97' (UINT8)
+  DequantizeLinear #137: 'qdq_s8_to_u8_quant_token_97' (UINT8) -> '/model.12/m.1/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #138: 'model.12.m.1.cv2.conv.weight' (INT8) -> '/model.12/m.1/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #139: '/model.12/Concat_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_99' (UINT8)
+  DequantizeLinear #140: 'qdq_s8_to_u8_quant_token_99' (UINT8) -> '/model.12/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #141: 'model.12.cv2.conv.weight' (INT8) -> '/model.12/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #142: '/model.14/Concat_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_101' (UINT8)
+  DequantizeLinear #143: 'qdq_s8_to_u8_quant_token_101' (UINT8) -> '/model.15/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #144: 'model.15.cv1.conv.weight' (INT8) -> '/model.15/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #145: '/model.15/m.0/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_103' (UINT8)
+  DequantizeLinear #146: 'qdq_s8_to_u8_quant_token_103' (UINT8) -> '/model.15/m.0/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #147: 'model.15.m.0.cv1.conv.weight' (INT8) -> '/model.15/m.0/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #148: '/model.15/m.0/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_105' (UINT8)
+  DequantizeLinear #149: 'qdq_s8_to_u8_quant_token_105' (UINT8) -> '/model.15/m.0/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #150: 'model.15.m.0.cv2.conv.weight' (INT8) -> '/model.15/m.0/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #151: '/model.15/m.1/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_107' (UINT8)
+  DequantizeLinear #152: 'qdq_s8_to_u8_quant_token_107' (UINT8) -> '/model.15/m.1/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #153: 'model.15.m.1.cv1.conv.weight' (INT8) -> '/model.15/m.1/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #154: '/model.15/m.1/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_109' (UINT8)
+  DequantizeLinear #155: 'qdq_s8_to_u8_quant_token_109' (UINT8) -> '/model.15/m.1/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #156: 'model.15.m.1.cv2.conv.weight' (INT8) -> '/model.15/m.1/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #157: '/model.15/Concat_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_111' (UINT8)
+  DequantizeLinear #158: 'qdq_s8_to_u8_quant_token_111' (UINT8) -> '/model.15/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #159: 'model.15.cv2.conv.weight' (INT8) -> '/model.15/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #160: '/model.22/cv2.0/cv2.0.0/conv/input_quantizer/Cast_output_0' (FLOAT) -> '/model.16/conv/input_quantizer/QuantizeLinear_output_0' (INT8)
+  DequantizeLinear #161: '/model.16/conv/input_quantizer/QuantizeLinear_output_0' (INT8) -> '/model.16/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #162: 'model.16.conv.weight' (INT8) -> '/model.16/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #163: '/model.17/Concat_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_113' (UINT8)
+  DequantizeLinear #164: 'qdq_s8_to_u8_quant_token_113' (UINT8) -> '/model.18/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #165: 'model.18.cv1.conv.weight' (INT8) -> '/model.18/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #166: '/model.18/m.0/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_115' (UINT8)
+  DequantizeLinear #167: 'qdq_s8_to_u8_quant_token_115' (UINT8) -> '/model.18/m.0/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #168: 'model.18.m.0.cv1.conv.weight' (INT8) -> '/model.18/m.0/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #169: '/model.18/m.0/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_117' (UINT8)
+  DequantizeLinear #170: 'qdq_s8_to_u8_quant_token_117' (UINT8) -> '/model.18/m.0/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #171: 'model.18.m.0.cv2.conv.weight' (INT8) -> '/model.18/m.0/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #172: '/model.18/m.1/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_119' (UINT8)
+  DequantizeLinear #173: 'qdq_s8_to_u8_quant_token_119' (UINT8) -> '/model.18/m.1/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #174: 'model.18.m.1.cv1.conv.weight' (INT8) -> '/model.18/m.1/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #175: '/model.18/m.1/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_121' (UINT8)
+  DequantizeLinear #176: 'qdq_s8_to_u8_quant_token_121' (UINT8) -> '/model.18/m.1/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #177: 'model.18.m.1.cv2.conv.weight' (INT8) -> '/model.18/m.1/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #178: '/model.18/Concat_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_123' (UINT8)
+  DequantizeLinear #179: 'qdq_s8_to_u8_quant_token_123' (UINT8) -> '/model.18/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #180: 'model.18.cv2.conv.weight' (INT8) -> '/model.18/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #181: '/model.22/cv2.1/cv2.1.0/conv/input_quantizer/Cast_output_0' (FLOAT) -> '/model.19/conv/input_quantizer/QuantizeLinear_output_0' (INT8)
+  DequantizeLinear #182: '/model.19/conv/input_quantizer/QuantizeLinear_output_0' (INT8) -> '/model.19/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #183: 'model.19.conv.weight' (INT8) -> '/model.19/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #184: '/model.20/Concat_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_125' (UINT8)
+  DequantizeLinear #185: 'qdq_s8_to_u8_quant_token_125' (UINT8) -> '/model.21/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #186: 'model.21.cv1.conv.weight' (INT8) -> '/model.21/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #187: '/model.21/m.0/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_127' (UINT8)
+  DequantizeLinear #188: 'qdq_s8_to_u8_quant_token_127' (UINT8) -> '/model.21/m.0/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #189: 'model.21.m.0.cv1.conv.weight' (INT8) -> '/model.21/m.0/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #190: '/model.21/m.0/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_129' (UINT8)
+  DequantizeLinear #191: 'qdq_s8_to_u8_quant_token_129' (UINT8) -> '/model.21/m.0/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #192: 'model.21.m.0.cv2.conv.weight' (INT8) -> '/model.21/m.0/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #193: '/model.21/m.1/cv1/conv/input_quantizer/Cast_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_131' (UINT8)
+  DequantizeLinear #194: 'qdq_s8_to_u8_quant_token_131' (UINT8) -> '/model.21/m.1/cv1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #195: 'model.21.m.1.cv1.conv.weight' (INT8) -> '/model.21/m.1/cv1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #196: '/model.21/m.1/cv1/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_133' (UINT8)
+  DequantizeLinear #197: 'qdq_s8_to_u8_quant_token_133' (UINT8) -> '/model.21/m.1/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #198: 'model.21.m.1.cv2.conv.weight' (INT8) -> '/model.21/m.1/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #199: '/model.21/Concat_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_135' (UINT8)
+  DequantizeLinear #200: 'qdq_s8_to_u8_quant_token_135' (UINT8) -> '/model.21/cv2/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #201: 'model.21.cv2.conv.weight' (INT8) -> '/model.21/cv2/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #202: '/model.22/cv2.2/cv2.2.0/conv/input_quantizer/Cast_output_0' (FLOAT) -> '/model.22/cv2.2/cv2.2.0/conv/input_quantizer/QuantizeLinear_output_0' (INT8)
+  DequantizeLinear #203: '/model.22/cv2.2/cv2.2.0/conv/input_quantizer/QuantizeLinear_output_0' (INT8) -> '/model.22/cv2.2/cv2.2.0/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #204: 'model.22.cv2.2.0.conv.weight' (INT8) -> '/model.22/cv2.2/cv2.2.0/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #205: '/model.22/cv2.2/cv2.2.0/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_137' (UINT8)
+  DequantizeLinear #206: 'qdq_s8_to_u8_quant_token_137' (UINT8) -> '/model.22/cv2.2/cv2.2.1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #207: 'model.22.cv2.2.1.conv.weight' (INT8) -> '/model.22/cv2.2/cv2.2.1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #208: '/model.19/conv/input_quantizer/QuantizeLinear_output_0' (INT8) -> '/model.19/conv/input_quantizer/DequantizeLinear_output_0/duplicated' (FLOAT)
+  DequantizeLinear #209: 'model.22.cv2.1.0.conv.weight' (INT8) -> '/model.22/cv2.1/cv2.1.0/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #210: '/model.22/cv2.1/cv2.1.0/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_139' (UINT8)
+  DequantizeLinear #211: 'qdq_s8_to_u8_quant_token_139' (UINT8) -> '/model.22/cv2.1/cv2.1.1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #212: 'model.22.cv2.1.1.conv.weight' (INT8) -> '/model.22/cv2.1/cv2.1.1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #213: '/model.16/conv/input_quantizer/QuantizeLinear_output_0' (INT8) -> '/model.16/conv/input_quantizer/DequantizeLinear_output_0/duplicated' (FLOAT)
+  DequantizeLinear #214: 'model.22.cv2.0.0.conv.weight' (INT8) -> '/model.22/cv2.0/cv2.0.0/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #215: '/model.22/cv2.0/cv2.0.0/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_141' (UINT8)
+  DequantizeLinear #216: 'qdq_s8_to_u8_quant_token_141' (UINT8) -> '/model.22/cv2.0/cv2.0.1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #217: 'model.22.cv2.0.1.conv.weight' (INT8) -> '/model.22/cv2.0/cv2.0.1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #218: '/model.22/cv2.2/cv2.2.0/conv/input_quantizer/QuantizeLinear_output_0' (INT8) -> '/model.22/cv2.2/cv2.2.0/conv/input_quantizer/DequantizeLinear_output_0/duplicated' (FLOAT)
+  DequantizeLinear #219: 'model.22.cv3.2.0.conv.weight' (INT8) -> '/model.22/cv3.2/cv3.2.0/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #220: '/model.22/cv3.2/cv3.2.0/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_143' (UINT8)
+  DequantizeLinear #221: 'qdq_s8_to_u8_quant_token_143' (UINT8) -> '/model.22/cv3.2/cv3.2.1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #222: 'model.22.cv3.2.1.conv.weight' (INT8) -> '/model.22/cv3.2/cv3.2.1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #223: '/model.19/conv/input_quantizer/QuantizeLinear_output_0' (INT8) -> '/model.19/conv/input_quantizer/DequantizeLinear_output_0/duplicated_token_2' (FLOAT)
+  DequantizeLinear #224: 'model.22.cv3.1.0.conv.weight' (INT8) -> '/model.22/cv3.1/cv3.1.0/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #225: '/model.22/cv3.1/cv3.1.0/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_145' (UINT8)
+  DequantizeLinear #226: 'qdq_s8_to_u8_quant_token_145' (UINT8) -> '/model.22/cv3.1/cv3.1.1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #227: 'model.22.cv3.1.1.conv.weight' (INT8) -> '/model.22/cv3.1/cv3.1.1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #228: '/model.16/conv/input_quantizer/QuantizeLinear_output_0' (INT8) -> '/model.16/conv/input_quantizer/DequantizeLinear_output_0/duplicated_token_0' (FLOAT)
+  DequantizeLinear #229: 'model.22.cv3.0.0.conv.weight' (INT8) -> '/model.22/cv3.0/cv3.0.0/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+  QuantizeLinear #230: '/model.22/cv3.0/cv3.0.0/act/Mul_output_0' (FLOAT) -> 'qdq_s8_to_u8_quant_token_147' (UINT8)
+  DequantizeLinear #231: 'qdq_s8_to_u8_quant_token_147' (UINT8) -> '/model.22/cv3.0/cv3.0.1/conv/input_quantizer/DequantizeLinear_output_0' (FLOAT)
+  DequantizeLinear #232: 'model.22.cv3.0.1.conv.weight' (INT8) -> '/model.22/cv3.0/cv3.0.1/conv/weight_quantizer/DequantizeLinear_output_0' (FLOAT)
+
+Summary:
+  Conv nodes: 84
+  QLinearConv nodes: 0
+  QuantizeLinear nodes: 75
+  DequantizeLinear nodes: 157
+
+Interpretation guidance:
+  - Conv input and weight both FLOAT/FLOAT16 usually indicate floating-point Conv.
+  - INT8/UINT8 input and weights on Conv are evidence of integer Conv, if valid for that operator.
+  - DequantizeLinear immediately before Conv often means Conv receives floating-point data.
+  - Q/DQ node counts alone do not prove full-integer inference.
+  - Unknown intermediate types mean this graph alone did not expose enough type information.
+  - Check actual execution-provider support and runtime profiling before claiming hardware INT8 execution.
